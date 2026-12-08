@@ -1,0 +1,75 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="Telefe.ar" tvg-name="Telefe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_logo_2018.svg/512px-Telefe_logo_2018.svg.png" group-title="Noticias",Telefe
+http://200.80.230.125:5056/Live/156e83fc40a27ad29aa75d08621524d0/telefe_480.m3u8
+#EXTINF:-1 tvg-id="ElTrece.ar" tvg-name="El Trece" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Logo_eltrece_2016.svg/512px-Logo_eltrece_2016.svg.png" group-title="Noticias",El Trece
+http://200.80.230.125:5056/Live/156e83fc40a27ad29aa75d08621524d0/eltrece_576.m3u8
+#EXTINF:-1 tvg-id="TvPublica.ar" tvg-name="Canal 7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Televisi%C3%B3n_P%C3%BAblica_logo_2021.svg/512px-Televisi%C3%B3n_P%C3%BAblica_logo_2021.svg.png" group-title="Noticias",Canal 7
+http://200.80.230.125:5056/Live/156e83fc40a27ad29aa75d08621524d0/tvpublica_720.m3u8
+#EXTINF:-1 tvg-id="AmericaTV.ar" tvg-name="America TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Am%C3%A9rica_TV_logo_2018.svg/512px-Am%C3%A9rica_TV_logo_2018.svg.png" group-title="Noticias",America TV
+http://200.80.230.125:5056/Live/156e83fc40a27ad29aa75d08621524d0/americatv_720.m3u8
+#EXTINF:-1 tvg-id="TodoNoticias.ar" tvg-name="Todos Noticias" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Todo_Noticias_logo.svg/512px-Todo_Noticias_logo.svg.png" group-title="Noticias",Todo Noticias
+http://200.80.230.125:5056/Live/156e83fc40a27ad29aa75d08621524d0/tn_720.m3u8
+#EXTINF:-1 tvg-id="ElNueve.ar" tvg-name="El Nueve" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/El_Nueve_logo_2017.svg/512px-El_Nueve_logo_2017.svg.png" group-title="Noticias",El Nueve
+http://190.7.19.206:8098/play/a0ob/index.m3u8
+#EXTINF:-1 tvg-id="CanalRural.ar" tvg-name="Canal Rural" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Canal_Rural_logo.svg/512px-Canal_Rural_logo.svg.png" group-title="Entretenimiento",Canal Rural
+http://200.80.230.125:5056/Live/156e83fc40a27ad29aa75d08621524d0/rural_720.m3u8
+#EXTINF:-1 tvg-id="ArgentinisimaSatelital.ar" tvg-name="Argentinisma Satelital" tvg-logo="https://i.imgur.com/8xG0W4v.png" group-title="Entretenimiento",Argentinisma Satelital
+http://200.80.230.125:5056/Live/156e83fc40a27ad29aa75d08621524d0/argentinisima_720.m3u8
+#EXTINF:-1 tvg-id="TierraMiaTV.ar" tvg-name="Tierra Mia TV" tvg-logo="https://i.imgur.com/fK9n1cM.png" group-title="Entretenimiento",Tierra Mia TV
+http://200.80.230.125:5056/Live/156e83fc40a27ad29aa75d08621524d0/tierramiatv_1080.m3u8
+#EXTINF:-1 tvg-id="C5N.ar" tvg-name="C5N" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/C5N_logo.svg/512px-C5N_logo.svg.png" group-title="Noticias",C5N
+http://200.80.230.125:5056/Live/156e83fc40a27ad29aa75d08621524d0/c5n_720.m3u8
+#EXTINF:-1 tvg-id="CronicaTV.ar" tvg-name="Cronica TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Cr%C3%B3nica_TV_logo.svg/512px-Cr%C3%B3nica_TV_logo.svg.png" group-title="Noticias",Cronica TV
+http://200.80.230.125:5056/Live/156e83fc40a27ad29aa75d08621524d0/CronicaTv.playlist.m3u8
+#EXTINF:-1 tvg-id="A24.ar" tvg-name="A24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/A24_logo_2017.svg/512px-A24_logo_2017.svg.png" group-title="Noticias",A24
+http://200.80.230.125:5056/Live/156e83fc40a27ad29aa75d08621524d0/a24.playlist.m3u8
+#EXTINF:-1 tvg-id="Canal9Televida.ar" tvg-name="Canal9Televida" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Canal_9_Televida_logo.svg/512px-Canal_9_Televida_logo.svg.png" group-title="Interior",Canal 9 Televida
+http://200.80.230.125:5056/Live/156e83fc40a27ad29aa75d08621524d0/canal9televida_720.m3u8
+#EXTINF:-1 tvg-id="LaNacion.ar" tvg-name="LaNacionMas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/LN%2B_logo.svg/512px-LN%2B_logo.svg.png" group-title="Noticias",La Nacion +
+http://200.80.230.125:5056/Live/156e83fc40a27ad29aa75d08621524d0/lntv_720.m3u8
+#EXTINF:-1 tvg-id="Canal26.ar" tvg-name="Canal26" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Canal_26_logo_2020.svg/512px-Canal_26_logo_2020.svg.png" group-title="Noticias",Canal 26
+http://200.80.230.125:5056/Live/156e83fc40a27ad29aa75d08621524d0/c26_1080.m3u8
+#EXTINF:-1 tvg-id="NetTV.ar" tvg-name="NetTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Net_TV_logo.svg/512px-Net_TV_logo.svg.png" group-title="Cine",Net TV
+http://200.80.230.125:5056/Live/156e83fc40a27ad29aa75d08621524d0/CanalNet.playlist.m3u8
+#EXTINF:-1 tvg-id="CiudadMagazine.ar" tvg-name="CiudadMagazine" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Ciudad_Magazine_logo.svg/512px-Ciudad_Magazine_logo.svg.png" group-title="Cine",Ciudad Magazine
+http://200.80.230.125:5056/Live/156e83fc40a27ad29aa75d08621524d0/Ciudadmagazine_720.m3u8
+#EXTINF:-1 tvg-id="ElDoce.ar" tvg-name="ElDoce" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/El_Doce_C%C3%B3rdoba_logo.svg/512px-El_Doce_C%C3%B3rdoba_logo.svg.png" group-title="Interior",El Doce Cordoba
+http://200.80.230.125:5056/Live/156e83fc40a27ad29aa75d08621524d0/eldoce.playlist.m3u8
+#EXTINF:-1 tvg-id="TelefeCordoba.ar" tvg-name="TelefeCordoba" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Telefe_C%C3%B3rdoba_logo.svg/512px-Telefe_C%C3%B3rdoba_logo.svg.png" group-title="Interior",Telefe Cordoba
+http://200.80.230.125:5056/Live/156e83fc40a27ad29aa75d08621524d0/cordobatelefe.playlist.m3u8
+#EXTINF:-1 tvg-id="ESPN.ar" tvg-name="ESPN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/512px-ESPN_wordmark.svg.png" group-title="Deportes",ESPN 1
+http://181.209.37.74:8001/play/a099/index.m3u8?token=miguel2026
+#EXTINF:-1 tvg-id="ESPN2.ar" tvg-name="ESPN2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/512px-ESPN2_logo.svg.png" group-title="Deportes",ESPN 2
+http://181.209.37.74:8001/play/a098/index.m3u8?token=miguel2026
+#EXTINF:-1 tvg-id="ESPN3.ar" tvg-name="ESPN3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/ESPN3_logo.svg/512px-ESPN3_logo.svg.png" group-title="Deportes",ESPN 3
+http://181.209.37.74:8001/play/a09a/index.m3u8?token=miguel2026
+#EXTINF:-1 tvg-id="ESPNPremium.ar" tvg-name="ESPNPremium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/ESPN_Premium_logo.svg/512px-ESPN_Premium_logo.svg.png" group-title="Deportes",ESPN Premium
+http://181.209.37.74:8001/play/a086/index.m3u8?token=miguel2026
+#EXTINF:-1 tvg-id="TyCSports.ar" tvg-name="TyC Sports HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/TyC_Sports_logo.svg/512px-TyC_Sports_logo.svg.png" group-title="Deportes",TyC Sports HD
+http://190.7.19.206:8098/play/a0mn/index.m3u8
+#EXTINF:-1 tvg-id="TNTSportsPremium.ar" tvg-name="TNTSportsPremium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/TNT_Sports_Argentina_logo.svg/512px-TNT_Sports_Argentina_logo.svg.png" group-title="Deportes",TNT Sports Premium
+http://181.209.37.74:8001/play/a06z/index.m3u8?token=miguel2026
+#EXTINF:-1 tvg-id="CanalLuz.ar" tvg-name="Canal Luz" tvg-logo="https://i.imgur.com/vH4K6vP.png" group-title="Interior",Canal Luz
+http://200.80.230.125:5056/Live/156e83fc40a27ad29aa75d08621524d0/canalluz_720.m3u8
+#EXTINF:-1 tvg-id="Volver.ar" tvg-name="Volver" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Volver_logo.svg/512px-Volver_logo.svg.png" group-title="Cine",Volver
+http://190.7.19.206:8098/play/a0lx/index.m3u8
+#EXTINF:-1 tvg-id="WarnerChannel.ar" tvg-name="Warner Channel HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Warner_Channel_logo_2018.svg/512px-Warner_Channel_logo_2018.svg.png" group-title="Cine",Warner Channel HD
+http://190.7.19.206:8098/play/a0p3/index.m3u8
+#EXTINF:-1 tvg-id="SonyChannel.ar" tvg-name="Sony HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Sony_Channel_Logo.svg/512px-Sony_Channel_Logo.svg.png" group-title="Cine",Sony HD
+http://190.7.19.206:8098/play/a0p2/index.m3u8
+#EXTINF:-1 tvg-id="SonyMovies.ar" tvg-name="Sony Movies HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Sony_Movies_logo.svg/512px-Sony_Movies_logo.svg.png" group-title="Cine",Sony Movies HD
+http://190.7.19.206:8098/play/a0p9/index.m3u8
+#EXTINF:-1 tvg-id="Space.ar" tvg-name="Space HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Space_logo_2015.svg/512px-Space_logo_2015.svg.png" group-title="Cine",Space HD
+http://190.7.19.206:8098/play/a0mr/index.m3u8
+#EXTINF:-1 tvg-id="StarChannel.ar" tvg-name="Star Channel HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/512px-Star_Channel_2020.svg.png" group-title="Cine",Star Channel HD
+http://190.7.19.206:8098/play/a0ny/index.m3u8
+#EXTINF:-1 tvg-id="StudioUniversal.ar" tvg-name="Studio Universal" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Studio_Universal_logo_2016.svg/512px-Studio_Universal_logo_2016.svg.png" group-title="Cine",Studio Universal
+http://190.7.19.206:8098/play/a0ly/index.m3u8
+#EXTINF:-1 tvg-id="TCM.ar" tvg-name="TCM" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Turner_Classic_Movies_logo.svg/512px-Turner_Classic_Movies_logo.svg.png" group-title="Cine",TCM
+http://190.7.19.206:8098/play/a0lw/index.m3u8
+#EXTINF:-1 tvg-id="TLNovelas.ar" tvg-name="TLNovelas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Tlnovelas_logo_2019.svg/512px-Tlnovelas_logo_2019.svg.png" group-title="Entretenimiento",TLNovelas
+http://190.7.19.206:8098/play/a0no/index.m3u8
+#EXTINF:-1 tvg-id="TNTNovelas.ar" tvg-name="TNT Novelas HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TNT_Novelas_logo.svg/512px-TNT_Novelas_logo.svg.png" group-title="Entretenimiento",TNT Novelas HD
+http://190.7.19.206:8098/play/a0o5/index.m3u8
+#EXTINF:-1 tvg-id="TNTSeries.ar" tvg-name="TNT Series HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/TNT_Series_logo.svg/512px-TNT_Series_logo.svg.png" group-title="Cine",TNT Series HD
+http://190.7.19.206:8098/play/a0o3/index.m3u8
